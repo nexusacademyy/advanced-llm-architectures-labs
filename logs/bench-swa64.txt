@@ -1,0 +1,9 @@
+swa64: 1,858,252 params   torch 2.14.0+cpu   threads 8   seed 1337   batch 32 x 256
+warm-up (excluded) 0.940  0.671  0.705  0.732  0.646   s/step
+repeat 1: median of 10 steps  0.673 s/step
+repeat 2: median of 10 steps  0.716 s/step
+repeat 3: median of 10 steps  0.731 s/step
+speed    0.716 s/step  (spread 0.673-0.731)   11,448 tok/s
+quality  val loss 0.9984 nats   ppl 2.714   1.4403 bits/char
+memory   peak RSS 1,204 MiB
+| swa64 | 1.86M | 0.716 (0.673-0.731) | 11,448 | 1,204 MiB | 1.440 | 8 threads, 1000 steps |

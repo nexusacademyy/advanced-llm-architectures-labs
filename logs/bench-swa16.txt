@@ -1,0 +1,9 @@
+swa16: 1,858,252 params   torch 2.14.0+cpu   threads 8   seed 1337   batch 32 x 256
+warm-up (excluded) 0.843  0.652  0.662  0.689  0.647   s/step
+repeat 1: median of 10 steps  0.698 s/step
+repeat 2: median of 10 steps  0.691 s/step
+repeat 3: median of 10 steps  0.680 s/step
+speed    0.691 s/step  (spread 0.680-0.698)   11,852 tok/s
+quality  val loss 0.9856 nats   ppl 2.679   1.4219 bits/char
+memory   peak RSS 1,216 MiB
+| swa16 | 1.86M | 0.691 (0.680-0.698) | 11,852 | 1,216 MiB | 1.422 | 8 threads, 1000 steps |

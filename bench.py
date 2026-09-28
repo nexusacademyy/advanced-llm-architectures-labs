@@ -9,7 +9,9 @@ import data, metrics
 from train import get_batch, B, T, SEED
 
 ARCHS = {"attn": "attn.TinyLM",      # every later section adds one line here
-         "looped": "looped.LoopedLM"}
+         "looped": "looped.LoopedLM",
+         "swa16": "swa.SWA16",
+         "swa64": "swa.SWA64"}
 BUDGET = 1000                        # training steps every compared row must have had
 
 
