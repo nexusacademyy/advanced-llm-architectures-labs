@@ -3,7 +3,6 @@ import argparse, math, os, sys, time
 import numpy as np
 import torch
 import data
-from attn import TinyLM
 
 B, T, SEED = 32, 256, 1337
 
@@ -61,10 +60,12 @@ def train(model, steps, every=100, log=print):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
+    ap.add_argument("--arch", default="attn")
     ap.add_argument("--steps", type=int, default=1000)
     ap.add_argument("--every", type=int, default=100)
-    ap.add_argument("--out", default="checkpoints/attn.pt")
+    ap.add_argument("--out")
     a = ap.parse_args()
+    a.out = a.out or f"checkpoints/{a.arch}.pt"
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     logf = open(a.out.replace(".pt", ".log"), "w")
 
@@ -75,8 +76,9 @@ if __name__ == "__main__":
 
     torch.manual_seed(SEED)
     _, vocab = data.load("train")
-    model = TinyLM(len(vocab))
-    log(f"torch {torch.__version__}  threads {torch.get_num_threads()}  seed {SEED}  "
+    from bench import build                  # the same registry bench.py measures
+    model = build(a.arch, vocab)
+    log(f"{a.arch}  torch {torch.__version__}  threads {torch.get_num_threads()}  seed {SEED}  "
         f"batch {B} x {T}  steps {a.steps}  params {sum(p.numel() for p in model.parameters()):,}")
     secs = train(model, a.steps, a.every, log)
     torch.save({"model": model.state_dict(), "vocab": vocab, "steps": a.steps, "seed": SEED,
