@@ -1,0 +1,9 @@
+attn: 1,858,252 params   torch 2.14.0+cpu   threads 8   seed 1337   batch 32 x 256
+warm-up (excluded) 0.844  0.717  0.779  0.715  0.689   s/step
+repeat 1: median of 10 steps  0.727 s/step
+repeat 2: median of 10 steps  0.680 s/step
+repeat 3: median of 10 steps  0.719 s/step
+speed    0.719 s/step  (spread 0.680-0.727)   11,387 tok/s
+quality  val loss 1.0198 nats   ppl 2.773   1.4713 bits/char
+memory   peak RSS 1,269 MiB
+| attn | 1.86M | 0.719 (0.680-0.727) | 11,387 | 1,269 MiB | 1.471 | 8 threads, 1000 steps |
