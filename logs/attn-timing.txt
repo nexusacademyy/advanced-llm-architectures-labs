@@ -1,0 +1,7 @@
+torch 2.14.0+cpu   threads 8   batch 4  heads 6  head 32
+     T   ours ms   math ms  flash ms  ours/flash
+   256       7.3       5.0       1.0        7.5x
+   512      21.0      22.5       3.8        5.5x
+ 1,024     100.4      70.9       7.9       12.6x
+ 2,048     360.8     284.4      28.6       12.6x
+ 4,096    1443.1    1171.4     132.2       10.9x
