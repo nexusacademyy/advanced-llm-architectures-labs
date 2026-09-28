@@ -11,7 +11,8 @@ from train import get_batch, B, T, SEED
 ARCHS = {"attn": "attn.TinyLM",      # every later section adds one line here
          "looped": "looped.LoopedLM",
          "swa16": "swa.SWA16",
-         "swa64": "swa.SWA64"}
+         "swa64": "swa.SWA64",
+         "linear": "linear_attn.LinearLM"}
 BUDGET = 1000                        # training steps every compared row must have had
 
 
