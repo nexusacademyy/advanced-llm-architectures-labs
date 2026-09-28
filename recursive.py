@@ -54,3 +54,34 @@ def flatten(trees):
             "is_leaf": torch.tensor(leaf), "root": torch.tensor(roots), "max_h": mh,
             "levels": [torch.nonzero(height == k).flatten() for k in range(mh + 1)]}
 
+
+class TreeLSTM(nn.Module):
+    """Binary Tree-LSTM (Tai et al. 2015): an input gate, an output gate and ONE FORGET GATE
+    PER CHILD, so a parent can keep one child's memory cell and drop the other's."""
+    def __init__(self, d=64, n_out=10):
+        super().__init__()
+        self.d = d
+        self.leaf = nn.Embedding(10, d)
+        self.op = nn.Embedding(2, d)
+        self.Wx = nn.Linear(d, 5 * d)               # i, f_left, f_right, o, u from the node's input
+        self.U = nn.Linear(2 * d, 5 * d, bias=False)  # ... and from both children's h
+        self.out = nn.Linear(d, n_out)
+
+    def cell(self, x, hl, hr, cl, cr):
+        i, fl, fr, o, u = (self.Wx(x) + self.U(torch.cat([hl, hr], -1))).chunk(5, -1)
+        c = torch.sigmoid(i) * torch.tanh(u) + torch.sigmoid(fl) * cl + torch.sigmoid(fr) * cr
+        return torch.sigmoid(o) * torch.tanh(c), c
+
+    def forward_batch(self, f):
+        n, d = len(f["tok"]), self.d
+        z = torch.zeros(n, d)
+        lv = f["levels"][0]                          # leaves: no children, zero h and c
+        hl = torch.zeros(len(lv), d)
+        h0, c0 = self.cell(self.leaf(f["tok"][lv]), hl, hl, hl, hl)
+        h, c = z.index_copy(0, lv, h0), z.index_copy(0, lv, c0)
+        for lvl in range(1, f["max_h"] + 1):
+            idx = f["levels"][lvl]
+            L, R = f["left"][idx], f["right"][idx]
+            hn, cn = self.cell(self.op(f["tok"][idx]), h[L], h[R], c[L], c[R])
+            h, c = h.index_copy(0, idx, hn), c.index_copy(0, idx, cn)
+        return self.out(h[f["root"]])
