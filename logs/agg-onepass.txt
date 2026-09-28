@@ -1,0 +1,4 @@
+one prompt   model qwen2.5-coder:7b   num_ctx 4096   prompt 9,021 chars
+tokens the model evaluated: 2,601
+reply '10'
+answer 10   true 30   wall 92 s

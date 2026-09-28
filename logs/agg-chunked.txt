@@ -1,0 +1,7 @@
+chunk 1  tickets   1-30   billing  4  18.3 s
+chunk 2  tickets  31-60   billing 10  20.1 s
+chunk 3  tickets  61-90   billing 11  21.1 s
+chunk 4  tickets  91-120  billing  5  18.5 s
+chunk 5  tickets 121-150  billing  2  15.9 s
+sub-calls 5   chars sent 9,833   wall 94 s
+counted by Python: 32   true 30   right 26   wrong 6   missed 4
