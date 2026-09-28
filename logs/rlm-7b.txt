@@ -1,0 +1,12 @@
+root qwen2.5-coder:7b   sub qwen2.5-coder:1.5b   query: What is the budget code for project heron?
+turn 1  FINAL refused, no code has run yet: 'FINAL(12345)'
+turn 2  code:
+   | for line in context.splitlines():
+   |     if "project heron" in line.lower():
+   |         print(line)
+   stdout 58 chars: 'entry 20514: the budget code for project heron is K-7431.'
+turn 3  FINAL -> 'K-7431'
+
+answer 'K-7431'   expected 'K-7431'   correct True
+root calls 3   sub calls 0   wall 26 s
+context 2,251,549 chars   root was sent 2,852 chars in total

@@ -1,0 +1,10 @@
+root qwen2.5-coder:1.5b   sub qwen2.5-coder:1.5b   query: What is the budget code for project heron?
+turn 1  FINAL refused, no code has run yet: 'FINAL(10000)'
+turn 2  code:
+   | llm_query("What is the budget code for project heron?")
+   stdout 84 chars: "llm_query #1: sent 42 chars, got 'The budget code for project Hero"
+turn 3  FINAL -> '1000000'
+
+answer '1000000'   expected 'K-7431'   correct False
+root calls 3   sub calls 1   wall 8 s
+context 2,251,549 chars   root was sent 2,840 chars in total
