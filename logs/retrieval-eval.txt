@@ -1,0 +1,10 @@
+questions 60   relevant chunks 72   one question = 1.7 points
+
+retriever       recall@1 recall@10  MRR@10  nDCG@10   nDCG 95% interval
+lexical            0.310     0.747   0.488    0.540   0.448 - 0.632
+dense              0.543     0.883   0.682    0.729   0.638 - 0.814
+hybrid             0.504     0.835   0.641    0.687   0.590 - 0.776
+hybrid+rerank      0.493     0.806   0.639    0.677   0.582 - 0.770
+
+hybrid minus dense, nDCG@10: -0.042   95% interval -0.120 to +0.038
+questions: hybrid better 11, worse 15, same 34
