@@ -1,0 +1,9 @@
+same token, different place in the text: experts shared between two occurrences, out of 8
+    token  times  L1    L2    L6    L12   L18   L24 
+      '.'    163   8.0   7.5   5.9   7.5   7.2   8.0
+   ' and'     83   7.4   8.0   5.0   6.0   6.0   5.9
+   ' the'     73   7.9   7.4   4.2   4.6   6.2   7.4
+     '\n'     56   8.0   7.8   7.5   7.3   6.8   7.6
+      ','     54   8.0   7.5   4.8   6.2   6.2   5.7
+     ' a'     46   7.6   7.2   4.1   4.8   5.7   7.3
+  any two          2.5   4.7   3.2   2.7   2.8   3.5   <- random pairs of tokens

@@ -1,0 +1,9 @@
+torch 2.14.0+cpu   transformers 5.17.0   threads 8
+loaded ibm-granite/granite-3.1-1b-a400m-instruct in fp32 in 1.4 s
+prompt       18 tokens routed through 24 layers
+validation   2,048 tokens routed in 8.8 s   = 393,216 expert picks recorded
+saved        checkpoints/granite-routes.pt
+answer       A router directs network traffic by forwarding data packets between devices on a local
+             network, establishing connections, and facilitating
+generate     24 new tokens in 5.5 s = 4.3 tokens per second, greedy
+peak RSS     7.52 GiB
