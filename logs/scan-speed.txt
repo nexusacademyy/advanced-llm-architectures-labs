@@ -1,0 +1,6 @@
+torch 2.14.0+cpu   threads 8   one layer, batch 32, forward + backward
+    T  sequential s  chunked s  chunked is
+   64         0.168      0.041        4.1x
+  128         0.323      0.078        4.2x
+  256         0.666      0.136        4.9x
+  512         2.107      0.238        8.9x
