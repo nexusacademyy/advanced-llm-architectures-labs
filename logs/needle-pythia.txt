@@ -1,0 +1,7 @@
+pythia  3 needles per cell  greedy  hits out of 3
+  length    depth 0.00  depth 0.25  depth 0.50  depth 0.75  depth 1.00   row
+     256         3 of 3       3 of 3       3 of 3       2 of 3       1 of 3   12 of 15
+     512         3 of 3       3 of 3       3 of 3       3 of 3       1 of 3   13 of 15
+    1024         3 of 3       3 of 3       3 of 3       3 of 3       0 of 3   12 of 15
+    1536         3 of 3       3 of 3       3 of 3       3 of 3       1 of 3   13 of 15
+  total 50 of 60   62 s   peak RSS 1,399 MiB

@@ -1,0 +1,7 @@
+mamba  3 needles per cell  greedy  hits out of 3
+  length    depth 0.00  depth 0.25  depth 0.50  depth 0.75  depth 1.00   row
+     256         3 of 3       3 of 3       3 of 3       3 of 3       1 of 3   13 of 15
+     512         3 of 3       3 of 3       3 of 3       3 of 3       3 of 3   15 of 15
+    1024         1 of 3       1 of 3       3 of 3       2 of 3       3 of 3   10 of 15
+    1536         0 of 3       0 of 3       0 of 3       2 of 3       3 of 3    5 of 15
+  total 43 of 60   372 s   peak RSS 1,614 MiB
