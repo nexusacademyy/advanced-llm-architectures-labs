@@ -1,0 +1,15 @@
+prompt: Once upon a time, there was a gentle alligator named Ally. She lived in a big river with
+her family. Ally loved to play with her friends
+greedy, 160 new tokens; showing the last 50 of each
+
+--- full cache  (cache holds 191 tokens)
+   "Well, you can count on your friends to help you find food. If you see someone looking for
+   food, you can ask them to come and pick up some food for you."  So, Ally went to her friends
+   and asked them
+--- window 48, no sinks  (cache holds 48 tokens)
+   of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of to
+   Took to Took to Took to Took to Took to Took to T
+--- window 48 = 4 sinks + 44  (cache holds 48 tokens)
+   . Just like how we need to eat healthy foods and exercise regularly, our bodies also need to
+   take care of themselves. Eating too much or too little can cause problems, so it's important
+   to eat a variety of foods and get enough exercise.

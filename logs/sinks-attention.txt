@@ -1,0 +1,14 @@
+SmolLM2-135M, 512 tokens, first token 'Once'; queries 256-511, all 9 heads
+   layer  to token 0  to tokens 1-3  to last 60  uniform
+       0        0.1%           0.4%       41.0%     0.3%
+       1        0.0%           0.3%       61.8%     0.3%
+       2        0.3%           0.4%       53.3%     0.3%
+       4        2.4%           0.1%       24.3%     0.3%
+       8        2.9%           0.1%       22.5%     0.3%
+      12       39.9%           0.1%       50.7%     0.3%
+      16       27.8%           0.0%       62.8%     0.3%
+      20       56.8%           0.1%       21.3%     0.3%
+      24       62.5%           0.0%       17.7%     0.3%
+      29       38.2%           0.1%       40.0%     0.3%
+   mean over all 30 layers: 28.2% of attention goes to token 0
+   layers where token 0 gets over half: 6 of 30

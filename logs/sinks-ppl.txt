@@ -1,0 +1,11 @@
+torch 2.14.0+cpu   transformers 5.17.0   threads 8
+SmolLM2-135M, 512 held-out tokens, cache of 64 tokens; 32 s for 511 steps
+perplexity of each block of 64 predicted tokens:
+                             1-64  65-128 129-192 193-256 257-320 321-384 385-448 449-512   65-511
+   full cache (dense)         5.8     6.0     6.7     5.5     8.3     4.5     4.6     6.7      5.9
+   window 64, no sinks        5.8   130.5    48.6    24.6   100.6    18.8    27.4    38.0     43.7
+   1 sink + 63 recent         5.8     8.0     7.7     6.3    11.7     6.8     5.9     7.5      7.5
+   4 sinks + 60 recent        5.8     7.9     7.6     6.2    11.7     6.8     5.9     7.4      7.5
+first block identical to dense: True
+cache at the end, windowed:  64 tokens    2,949,120 bytes per row
+cache at the end, full:     511 tokens   23,546,880 bytes
