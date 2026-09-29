@@ -1,0 +1,5 @@
+model BAAI/bge-small-en-v1.5   torch threads 8
+chunks 3,793 from data/rag/chunks-headings.jsonl
+encoded in 137.9 s = 27.5 chunks/s
+matrix (3793, 384) float32 = 5,826,048 bytes -> data/rag/emb-bge.npy
+norms min 1.0000 max 1.0000
