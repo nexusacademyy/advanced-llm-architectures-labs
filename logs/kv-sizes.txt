@@ -1,0 +1,4 @@
+fp32, batch 1 unless marked        layers heads  kv  hd  per token     2,048     8,192  8,192 x8
+   SmolLM2-135M                        30     9   3  64     46,080    90 MiB   360 MiB 2,880 MiB
+   pythia-160m                         12    12  12  64     73,728   144 MiB   576 MiB 4,608 MiB
+   SmolLM2, no GQA                     30     9   9  64    138,240   270 MiB 1,080 MiB 8,640 MiB
