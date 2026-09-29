@@ -1,0 +1,6 @@
+pythia  threads 8  load 0.5 s  32 new tokens  warm-up 1 excluded  repeats 5
+  first call ever: TTFT 122 ms   (excluded)
+  prompt    64   TTFT ms 88 (72-92)           decode tok/s 17.2 (15.1-18.2)
+  prompt   256   TTFT ms 177 (163-180)        decode tok/s 17.2 (16.7-18.1)
+  prompt  1024   TTFT ms 629 (611-737)        decode tok/s 15.6 (15.4-15.9)
+  peak RSS 1,395 MiB

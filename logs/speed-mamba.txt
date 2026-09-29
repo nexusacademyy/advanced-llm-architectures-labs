@@ -1,0 +1,6 @@
+mamba  threads 8  load 0.4 s  32 new tokens  warm-up 1 excluded  repeats 5
+  first call ever: TTFT 364 ms   (excluded)
+  prompt    64   TTFT ms 327 (295-335)        decode tok/s 13.4 (12.3-14.0)
+  prompt   256   TTFT ms 1,505 (1,461-1,523)  decode tok/s 13.3 (13.1-13.7)
+  prompt  1024   TTFT ms 7,225 (7,053-7,274)  decode tok/s 12.5 (10.5-14.1)
+  peak RSS 1,392 MiB
