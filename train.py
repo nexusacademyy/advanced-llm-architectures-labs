@@ -4,7 +4,7 @@ import numpy as np
 import torch
 import data
 
-B, T, SEED = 32, 256, 1337
+B, T, SEED = 32, 256, int(os.environ.get("SEED", "1337"))
 
 
 def get_batch(ids, gen, b=B, t=T):
