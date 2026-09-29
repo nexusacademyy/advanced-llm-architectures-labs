@@ -1,0 +1,7 @@
+StaticCache(max_cache_len=512): 30 x StaticLayer
+   allocated, empty           seq    0   23,592,960 bytes
+   after the 64-token prompt  seq   64   23,592,960 bytes
+   = 46,080 x 512 = 23,592,960: sized for 512 tokens, whatever is used
+   generate 32, cache_implementation=dynamic  2.60 s
+   generate 32, cache_implementation=static   2.85 s
+   same 32 tokens: True

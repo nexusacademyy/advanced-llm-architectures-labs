@@ -1,0 +1,6 @@
+DynamicCache: 30 x DynamicLayer
+   after the 64-token prompt  seq   64    2,949,120 bytes
+   after  1 new tokens        seq   65    2,995,200 bytes
+   after 16 new tokens        seq   80    3,686,400 bytes
+   after 32 new tokens        seq   96    4,423,680 bytes
+   each token adds 46,080 bytes: the formula's number

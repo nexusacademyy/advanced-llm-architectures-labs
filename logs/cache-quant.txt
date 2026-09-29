@@ -1,0 +1,7 @@
+backend optimum.quanto  installed: False
+backend hqq             installed: False
+fp32 cache of 512 tokens 23,592,960 bytes
+   bits       bytes  of fp32  mean rel err  tokens before the first change
+      8   6,105,600    25.9%         0.006                         32 of 32
+      4   3,156,480    13.4%         0.109                          2 of 32
+      2   1,681,920     7.1%         0.681                          0 of 32

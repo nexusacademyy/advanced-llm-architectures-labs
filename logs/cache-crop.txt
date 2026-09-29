@@ -1,0 +1,7 @@
+prefix 480 tokens cached in 0.72 s   seq 480
+   + continuation A, 16 tokens   seq 496
+   crop(-16)                     seq 480
+   + continuation B, 16 tokens   seq 496   0.12 s
+from scratch, prefix + B, 496 tokens          0.64 s
+   largest logit difference 0.0e+00   same next tokens: True
+   the untouched copy still holds seq 480
