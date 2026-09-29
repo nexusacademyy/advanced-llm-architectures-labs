@@ -1,0 +1,30 @@
+ 1 GROUNDED     hit  right copy a whole directory tree to a new place
+ 2 GROUNDED     hit  right how much free space is left on the disk
+ 3 REFUSED      miss -     create nested directories including missing parents
+ 4 NO CITATION  hit  right count how many times each item appears
+ 5 GROUNDED     hit  right cache the results of an expensive function call
+ 6 NO CITATION  hit  right run a command and capture its output
+ 7 REFUSED      miss -     standard deviation of a list of numbers
+ 8 GROUNDED     hit  right wrap a long paragraph to a given line width
+ 9 GROUNDED     hit  right the k smallest items from a collection
+10 GROUNDED     hit  right encode binary data as base64 text
+11 GROUNDED     hit  right escape special characters for use in a URL
+12 GROUNDED     hit  right parse a date string with a format into a datetime
+13 UNSUPPORTED  hit  right print the stack trace of the current exception
+14 GROUNDED     hit  right check if two floating point numbers are nearly equal
+15 GROUNDED     hit  right group consecutive items that share a key
+16 GROUNDED     hit  right check whether a string is a valid IP address
+17 GROUNDED     hit  -     SequenceMatcher ratio
+18 NO CITATION  hit  right set_progress_handler
+19 NO CITATION  hit  right getaddrinfo
+20 GROUNDED     hit  right uuid5 namespace
+questions 20 (every third of 60)   model qwen2.5-coder:7b   sources: dense top 4
+answer's chunk among the sources: 18 of 20
+verdict          sources hold it   sources miss it   names the entry
+GROUNDED                      13                 0                12
+UNSUPPORTED                    1                 0                 1
+NO CITATION                    4                 0                 4
+BAD CITATION                   0                 0                 0
+REFUSED                        0                 2                 0
+right answers: 17 of 20   right AND grounded: 12
+wall 446 s, 12,718 prompt tokens
