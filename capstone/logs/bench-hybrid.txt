@@ -1,0 +1,9 @@
+hybrid: 1,867,364 params   torch 2.14.0+cpu   threads 8   seed 1337   batch 32 x 256
+warm-up (excluded) 1.112  0.875  0.938  0.999  0.978   s/step
+repeat 1: median of 10 steps  1.051 s/step
+repeat 2: median of 10 steps  0.987 s/step
+repeat 3: median of 10 steps  1.044 s/step
+speed    1.044 s/step  (spread 0.987-1.051)   7,847 tok/s
+quality  val loss 0.7858 nats   ppl 2.194   1.1337 bits/char
+memory   peak RSS 2,462 MiB
+| hybrid | 1.87M | 1.044 (0.987-1.051) | 7,847 | 2,462 MiB | 1.134 | 8 threads, 1000 steps |
