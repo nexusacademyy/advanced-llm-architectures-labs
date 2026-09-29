@@ -13,7 +13,8 @@ ARCHS = {"attn": "attn.TinyLM",      # every later section adds one line here
          "swa16": "swa.SWA16",
          "swa64": "swa.SWA64",
          "linear": "linear_attn.LinearLM",
-         "ssm": "ssm.MambaLM"}
+         "ssm": "ssm.MambaLM",
+         "hybrid": "hybrid.HybridLM"}
 BUDGET = 1000                        # training steps every compared row must have had
 
 

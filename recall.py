@@ -27,8 +27,11 @@ def build(arch, n_pairs):
     if arch == "attn":
         from attn import TinyLM
         return TinyLM(K + V, d=64, n_layer=2, n_head=4, ctx=4 * n_pairs)
-    from ssm import MambaLM
-    return MambaLM(K + V, d=64, n_layer=2)
+    if arch == "ssm":
+        from ssm import MambaLM
+        return MambaLM(K + V, d=64, n_layer=2)
+    from hybrid import HybridLM
+    return HybridLM(K + V, d=64, layout="sa", n_head=4)
 
 
 def loss_acc(model, x, y):
@@ -58,7 +61,7 @@ def run(arch, n_pairs, steps, b=64, seed=0, log=print):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("arch", choices=["attn", "ssm"])
+    ap.add_argument("arch", choices=["attn", "ssm", "hybrid"])
     ap.add_argument("--pairs", type=int, default=16)
     ap.add_argument("--steps", type=int, default=400)
     ap.add_argument("--save")
