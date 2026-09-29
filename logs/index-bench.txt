@@ -1,0 +1,12 @@
+faiss 1.15.1   vectors 3,793 x 384   queries 500   k 10   threads 1
+
+index              recall@10  us/query  (3 repeats)          bytes
+Flat                   1.000     154.3  (151.9-156.8)    5,826,093
+HNSW32 ef 16           0.945      38.7  (36.8-41.4)      6,855,726
+HNSW32 ef 64           0.986      81.3  (78.7-83.4)      6,855,726
+HNSW32 ef 256          0.998     239.7  (221.5-268.4)    6,855,726
+IVF64 nprobe 1         0.519      16.1  (15.9-17.0)      5,955,347
+IVF64 nprobe 4         0.802      26.8  (26.7-30.0)      5,955,347
+IVF64 nprobe 16        0.958      63.5  (62.1-69.4)      5,955,347
+
+encoding ONE query with bge-small: 20,313 us
