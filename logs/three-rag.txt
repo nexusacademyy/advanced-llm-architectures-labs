@@ -1,0 +1,5 @@
+ 1 rag      sent  2,597 chars  prompt tokens   665  wall  30.3 s  right  'shutil.copytree'
+ 5 rag      sent  2,440 chars  prompt tokens   579  wall  17.4 s  WRONG  'functools.cache'
+ 9 rag      sent  2,000 chars  prompt tokens   594  wall  18.9 s  right  'heapq.nsmallest'
+13 rag      sent  2,282 chars  prompt tokens   576  wall  17.8 s  right  'traceback.print_exc'
+17 rag      sent  2,823 chars  prompt tokens   804  wall  25.9 s  right  'difflib.SequenceMatcher.ratio'

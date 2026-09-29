@@ -1,0 +1,5 @@
+ 1 long_cut sent 15,898 chars  prompt tokens 3,804  wall 139.8 s  right  'shutil.copytree'
+ 5 long_cut sent 15,907 chars  prompt tokens 3,827  wall 132.0 s  WRONG  'functools.cache'
+ 9 long_cut sent 14,995 chars  prompt tokens 3,733  wall 123.2 s  right  'heapq.nsmallest'
+13 long_cut sent 16,117 chars  prompt tokens 3,688  wall 123.9 s  right  'traceback.print_exc'
+17 long_cut sent 17,234 chars  prompt tokens 4,871  wall 168.6 s  right  'difflib.SequenceMatcher.ratio'
