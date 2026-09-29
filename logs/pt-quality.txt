@@ -1,0 +1,6 @@
+pythia: 8 windows of 512 tokens, 4,088 predictions, 3.6 s
+pythia: loss 2.4578 nats/token   ppl 11.68   0.8892 bits/char   peak RSS 1,364 MiB
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `selective_scan_fn` is falling back to its reference PyTorch implementation because `mamba_ssm` is not installed. This is correct but much slower; install `mamba_ssm` for the optimized kernel.
+mamba: 8 windows of 512 tokens, 4,088 predictions, 27.3 s
+mamba: loss 2.2008 nats/token   ppl 9.03   0.7962 bits/char   peak RSS 1,247 MiB
