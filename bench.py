@@ -14,7 +14,11 @@ ARCHS = {"attn": "attn.TinyLM",      # every later section adds one line here
          "swa64": "swa.SWA64",
          "linear": "linear_attn.LinearLM",
          "ssm": "ssm.MambaLM",
-         "hybrid": "hybrid.HybridLM"}
+         "hybrid": "hybrid.HybridLM",
+         "moe": "moe.MoELM",
+         "moe_noaux": "moe.MoENoAux",
+         "moe_tilt": "moe.MoETilt",
+         "moe_tilt_aux": "moe.MoETiltAux"}
 BUDGET = 1000                        # training steps every compared row must have had
 
 
@@ -79,4 +83,4 @@ if __name__ == "__main__":
     print(f"memory   peak RSS {rss:,.0f} MiB")
     print(f"| {a.arch} | {params / 1e6:.2f}M | {s:.3f} ({min(reps):.3f}-{max(reps):.3f}) | "
           f"{B * T / s:,.0f} | {rss:,.0f} MiB | {q['bpc']:.3f} | {a.threads} threads, "
-          f"{BUDGET} steps |")
+          f"{BUDGET} steps{model.note() if hasattr(model, 'note') else ''} |")

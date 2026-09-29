@@ -54,6 +54,8 @@ def train(model, steps, every=100, log=print):
             n = every if step % every == 0 else step % every
             log(f"step {step:>5}  train {run / n:.3f}  val {quick_val(model, val_ids):.3f}  "
                 f"{(now - tl) / n:.3f} s/step  elapsed {now - t0:6.1f} s")
+            if hasattr(model, "load_line"):          # MoE models also log their expert load
+                log(model.load_line())
             run, tl = 0.0, time.perf_counter()
     return time.perf_counter() - t0
 
