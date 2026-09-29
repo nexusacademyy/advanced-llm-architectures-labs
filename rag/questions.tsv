@@ -1,0 +1,62 @@
+# question<TAB>kind<TAB>relevant entries (space-separated). Written by hand; kind: words = described in
+# plain words, chosen without reading the docstrings; name = the identifier itself, as a programmer types it
+copy a whole directory tree to a new place	words	shutil.copytree
+delete a folder and everything inside it	words	shutil.rmtree
+find where an executable program is installed on the PATH	words	shutil.which
+how much free space is left on the disk	words	shutil.disk_usage
+create a zip or tar archive of a directory	words	shutil.make_archive
+walk through every folder and file under a directory	words	os.walk os.fwalk
+create nested directories including missing parents	words	os.makedirs
+turn a Python object into a JSON string	words	json.dumps
+parse a JSON string into Python objects	words	json.loads
+count how many times each item appears	words	collections.Counter
+a tuple subclass with named fields	words	collections.namedtuple
+dictionary that supplies a default value for missing keys	words	collections.defaultdict
+cache the results of an expensive function call	words	functools.lru_cache
+fix some arguments of a function to make a new callable	words	functools.partial
+keep the name and docstring of a wrapped function in a decorator	words	functools.wraps functools.update_wrapper
+run a command and capture its output	words	subprocess.run subprocess.check_output subprocess.getoutput subprocess.getstatusoutput
+hash a file with sha256	words	hashlib.file_digest
+pick a random sample of items without replacement	words	random.Random.sample
+standard deviation of a list of numbers	words	statistics.stdev
+the most common value in a list of data	words	statistics.mode statistics.multimode
+remove common leading whitespace from a block of text	words	textwrap.dedent
+wrap a long paragraph to a given line width	words	textwrap.wrap textwrap.fill textwrap.TextWrapper
+a temporary directory deleted automatically when done	words	tempfile.TemporaryDirectory
+find files whose names match a wildcard pattern	words	glob.glob glob.iglob
+the k smallest items from a collection	words	heapq.nsmallest
+split a shell command line into arguments respecting quotes	words	shlex.split
+ignore a specific exception inside a with block	words	contextlib.suppress
+encode binary data as base64 text	words	base64.b64encode
+split a URL into scheme host path and query	words	urllib.parse.urlparse
+build a query string from a dictionary of parameters	words	urllib.parse.urlencode
+escape special characters for use in a URL	words	urllib.parse.quote
+find the closest matching words to a misspelt word	words	difflib.get_close_matches
+show the differences between two files as a unified diff	words	difflib.unified_diff
+parse a date string with a format into a datetime	words	datetime.datetime.strptime
+measure how long a small snippet of code takes to run	words	timeit.Timer timeit.Timer.timeit timeit.repeat
+a high resolution clock for measuring elapsed time	words	time.perf_counter
+print the stack trace of the current exception	words	traceback.print_exc
+wait until all items in the queue have been processed	words	queue.Queue.join
+number of ways to choose k items from n	words	math.comb
+check if two floating point numbers are nearly equal	words	math.isclose
+generate a random token that is safe to put in a URL	words	secrets.token_urlsafe
+all orderings of the items in a list	words	itertools.permutations
+group consecutive items that share a key	words	itertools.groupby
+write log messages to a file that rotates at midnight	words	logging.handlers.TimedRotatingFileHandler
+guess the MIME type of a file from its name	words	mimetypes.guess_type mimetypes.MimeTypes.guess_type
+check whether a string is a valid IP address	words	ipaddress.ip_address
+open a gzip compressed file	words	gzip.open
+get the name of the user who is logged in	words	getpass.getuser
+SequenceMatcher ratio	name	difflib.SequenceMatcher.ratio
+crc32 checksum	name	zlib.crc32
+TopologicalSorter get_ready	name	graphlib.TopologicalSorter.get_ready
+set_progress_handler	name	sqlite3.Connection.set_progress_handler
+NamedTemporaryFile delete	name	tempfile.NamedTemporaryFile
+ExitStack callback	name	contextlib.ExitStack
+getaddrinfo	name	socket.getaddrinfo
+freedesktop os-release	name	platform.freedesktop_os_release
+BooleanOptionalAction	name	argparse.BooleanOptionalAction
+uuid5 namespace	name	uuid.uuid5
+z85decode	name	base64.z85decode
+summarize_address_range	name	ipaddress.summarize_address_range

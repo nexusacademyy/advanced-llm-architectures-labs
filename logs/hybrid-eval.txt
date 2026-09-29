@@ -1,0 +1,6 @@
+questions 60  (48 in plain words, 12 by name)   chunks 3,793   RRF k 60, depth 50
+
+retriever   words @1   @10   name @1   @10   all @1   @10    ms/q
+lexical           13    34         8    12       21    46     2.2
+dense             24    42        11    11       35    53    20.6
+hybrid            21    39        11    12       32    51    21.4
