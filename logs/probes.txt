@@ -1,0 +1,9 @@
+selcopy    attn    106,002 params  600 steps    87 s  test accuracy  99.9%
+selcopy    ssm      78,762 params  600 steps   145 s  test accuracy  89.6%
+selcopy    ssm80   114,128 params  600 steps   171 s  test accuracy  92.0%
+induction  attn    106,256 params  600 steps   101 s  test accuracy 100.0%
+induction  ssm      78,504 params  600 steps   144 s  test accuracy  93.3%
+induction  ssm80   113,806 params  600 steps   176 s  test accuracy  95.6%
+mqar       attn    118,656 params  600 steps    53 s  test accuracy  99.9%
+mqar       ssm      92,952 params  600 steps    92 s  test accuracy  31.8%
+mqar       ssm80   131,838 params  600 steps   107 s  test accuracy  23.4%
