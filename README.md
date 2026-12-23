@@ -37,8 +37,8 @@ Later sections add a few tools on top of `requirements.txt`, with the same pins 
 - `sNN/` holds the lab files for Section NN. Labs run them from inside `archlab/`, for example
   `python ../s02/params.py`, or copy one in, for example `cp ../s02/train.py .`.
 - `archlab/` is **your** results repository. You create it yourself in lecture 9
-  ("Opening archlab/") with `git init`, and it grows one commit per lab. It is not in this repo on
-  purpose: the point of the course is that every number in it is one you measured.
+  ("Opening archlab/") with `git init`, and it grows one commit per lab, so every number in it is
+  one you measured. The instructor's finished one is on the `archlab` branch (see below).
 - Datasets and models are downloaded by the labs (for example `s02/fetch.sh` fetches TinyStories
   and checks its SHA-256). Checkpoints are produced by the training labs; they are not shipped.
 
@@ -55,6 +55,24 @@ python train.py --arch looped    # later sections: looped, swa16, swa64, linear,
 
 Each run writes `checkpoints/<name>.pt` and a `.log` next to it. `bench.py` refuses a checkpoint
 that did not train for exactly 1000 steps on the pinned corpus, so every compared row is fair.
+
+## The finished archlab (reference)
+
+The `archlab` branch of this repository is the instructor's finished results repository from the
+course: 48 commits, one per lab, ending with the capstone report. Document D10 quotes its final
+`results.md`.
+
+```sh
+git clone -b archlab https://github.com/nexusacademyy/advanced-llm-architectures-labs.git archlab-reference
+cd archlab-reference && git log --oneline
+```
+
+Use it to compare with your own `archlab/`, or to see exactly what a lab committed
+(`git show <commit>`). `logs/` holds the bench outputs the results table was built from.
+Checkpoints are not in it; its `.gitignore` leaves them out. Expect small differences from your
+own numbers on different hardware.
+
+`reference/stride.txt` is the strided-evaluation log quoted in D02, section 4.2.
 
 ## What is in each folder
 

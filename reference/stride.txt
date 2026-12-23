@@ -1,0 +1,24 @@
+def build(arch, vocab):
+    mod, cls = ARCHS[arch].rsplit(".", 1)
+    return getattr(importlib.import_module(mod), cls)(len(vocab))
+
+
+def checkpoint(arch, path, vocab):
+    ck = torch.load(path)
+    if ck["steps"] != BUDGET or ck["corpus_sha256"] != data.PIN:
+        raise SystemExit(f"REFUSED {path}: {ck['steps']} steps on {ck['corpus_sha256'][:12]}, "
+                         f"bench needs {BUDGET} steps on {data.PIN[:12]}")
+    m = build(arch, vocab)
+    m.load_state_dict(ck["model"])
+    return m
+
+
+def speed(arch, vocab, ids, warmup, steps, repeats):
+attn stride 256: nats 1.0198 ppl 2.773 bpc 1.4713  (54s)
+attn stride 128: nats 1.0000 ppl 2.718 bpc 1.4426  (108s)
+attn stride 64: nats 1.0024 ppl 2.725 bpc 1.4462  (216s)
+ssm stride 256: nats 0.7810 ppl 2.184 bpc 1.1268  (77s)
+ssm stride 128: nats 0.7550 ppl 2.128 bpc 1.0892  (155s)
+ssm stride 64: nats 0.7548 ppl 2.127 bpc 1.0890  (310s)
+
+[exited with code 0]
