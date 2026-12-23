@@ -1,0 +1,7 @@
+# archlab bench - CPU only. Exact pins; the full resolved set goes in requirements.lock
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.0+cpu
+transformers==5.17.0
+numpy==2.5.3
+einops==0.8.2
+psutil==7.2.2
